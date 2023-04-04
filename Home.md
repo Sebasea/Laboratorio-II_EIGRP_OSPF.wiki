@@ -39,9 +39,8 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 # Conclusiones
 
-La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase de subneteo y direccionamiento IPv4 en una red LAN, así mismo reforzar habilidades de cableado estructurado, configuración basica de dispositivos de red y uso de comandos de red.
+La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase acerca de los distintos tipos de protocolos de direccionamiento como lo son OSPF y EIGRP ya sea para IPv4 y IPv6 y de esta misma forma, reforzar habilidades y conocimientos en estos temas. De la misma manera, se aplicaron los conocimientos básicos para la configuración de dispositivos de red y el uso de comandos de red para la configuración misma.
 
-Por otro lado el switch #2 fue configurado de la misma manera que los demás sin emabargo, presenta una falla de conectividad a la que despues de examinarlo no fue posible encontrarle solución.
 
 # Desafíos
 A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
