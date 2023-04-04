@@ -21,11 +21,22 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 # Análisis y Resultados
 
-## Verificación direcciones IP 
+**Conexión Misma VLAN en INTRANET BOG**
 
-**Comando IP CONFIG**
+![image](https://user-images.githubusercontent.com/94433515/229946277-abce087e-a145-4ec0-bf92-806687341f54.png)
 
-![image](https://user-images.githubusercontent.com/78554835/195930158-62c0bbef-d430-455f-a7c3-7dbe076eaed9.png)
+**Conexión INTER-VLANS en INTRANET BOG**
+
+![image](https://user-images.githubusercontent.com/94433515/229946426-7d1a3cd1-ada7-4163-acaf-72ef674af79b.png)
+
+**Conexión Misma VLAN en INTRANET MAD**
+
+![image](https://user-images.githubusercontent.com/94433515/229946696-ef7e712a-c647-43e7-8b1f-d4d67a79e2f9.png)
+
+**Conexión INTER-VLANS en INTRANET MAD**
+
+![image](https://user-images.githubusercontent.com/94433515/229946757-c55330bb-cc41-4261-82eb-354ad051924a.png)
+
 
 # Configuraciones
 
@@ -35,9 +46,17 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 [R1_BOG.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153638/R1_BOG.txt)
 
+[R2_ESP.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11154006/R2_ESP.txt)
 
+[SW5_Intranet.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153972/SW5_Intranet.txt)
+
+[SW6_Intranet.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153977/SW6_Intranet.txt)
+
+[SW_MultiLayer.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153979/SW_MultiLayer.txt)
 
 # Conclusiones
+
+
 
 La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase acerca de los distintos tipos de protocolos de direccionamiento como lo son OSPF y EIGRP ya sea para IPv4 y IPv6 y de esta misma forma, reforzar habilidades y conocimientos en estos temas. De la misma manera, se aplicaron los conocimientos básicos para la configuración de dispositivos de red y el uso de comandos de red para la configuración misma.
 
