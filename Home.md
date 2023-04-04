@@ -27,49 +27,6 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 ![image](https://user-images.githubusercontent.com/78554835/195930158-62c0bbef-d430-455f-a7c3-7dbe076eaed9.png)
 
-## Verificación de VLANS
-
-**Comando SHOW VLAN**
-
-![image](https://user-images.githubusercontent.com/78554835/195930883-6bf1150f-69ea-42a3-86e6-e3cbd4efa9b7.png)
-
-## Configuración interVLANS
-
-1. ¿En qué interface del router se debe configurar? 
-Se debe configurar en la interface Fa 0/1
-
-2. ¿Cuántas subinterfaces se deben crear y configurar? 
-Se deben crear 4 subinterfaces.
-
-3. ¿Qué protocolo de encapsulamiento se debe configurar?
-
-Se debe utilizar el protocolo de encapsulamiento IEEE 802.1Q o (dot1Q) utilizado para que multiples redes puedan compartir datos por el mismo medio físico sin presentar interferencia. 
-
-## Conectividad entre PCs
-
-**Conectividad de PCs conectados a la msima VLAN - Comando PING + IP del PC de la misma VLAN**
-
-![image](https://user-images.githubusercontent.com/78554835/195945032-a10bbabd-bffa-4e57-b63c-e661bdf2e186.png)
-
-
-**Conectividad de los PCs con su puerta de enlace**
-
-![image](https://user-images.githubusercontent.com/78554835/195949959-94533c3b-6cc1-4c5e-b44c-f581975ee7f5.png)
-
-
-**Conectividad de PCs conectados a la msima VLAN - Comando PING + IP del PC de VLAN distinta**
-
-![image](https://user-images.githubusercontent.com/78554835/195949456-0d25b5f0-98ea-45f5-9d73-205917a59f56.png)
-
-
-##  Verificación Telnet
-
-![image](https://user-images.githubusercontent.com/78554835/195950216-e1e9493e-baae-427c-b889-4255ad9eeeeb.png)
-
-## Tráfico generado
-![image](https://user-images.githubusercontent.com/94433515/195956785-5accbecf-723d-49a7-b3a1-686efea37a20.png)
-![image](https://user-images.githubusercontent.com/94433515/195956795-e3664325-fc5a-43b3-bb7c-e16bbfd555df.png)
-En las imagenes anteriormente mostradas se demuestra que hay un tráfico de paquetes dentro de la red.
 
 # Conclusiones
 
