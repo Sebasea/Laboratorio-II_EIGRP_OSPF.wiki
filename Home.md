@@ -1,6 +1,6 @@
 Welcome to the Laboratorio-II_EIGRP_OSPF wiki!
 
-### Juan Esteban Villalobos, Juan Sebastián Viracachá
+### By Juan Esteban Villalobos, Juan Sebastián Viracachá
 
 ## ARCHIVO 
 
