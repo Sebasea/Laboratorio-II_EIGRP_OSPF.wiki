@@ -11,15 +11,13 @@ Welcome to the Laboratorio-II_EIGRP_OSPF wiki!
 
 # Procedimiento
 
-Para la elaboración de este laboratorio se utilizó la topología de red empleada en el workshop #4 de este curso. Una vez montada la estructura se continuo el proceso realizando el cableado estructurado en la sala de redes y en la topología física. El segundo paso fue plantear la propuesta de división de la red por lo que se realizo el debido procedimiento teniendo en cuenta que cada VLAN requería 254 clientes.
+Para la elaboración de este laboratorio se utilizó la topología de red empleada en el challenge 3. Una vez montada la estructura, se agregaron otros dispositivos para crear la red INTERNET -IPv4- y INTRANET MAD -IPv6-. El segundo paso fue plantear el direccionamiento tanto IPv6 y IPv4 en la red global.
 
-![image](https://user-images.githubusercontent.com/78554835/195761343-62e21e60-ff24-49c6-9583-edd6352c77e1.png)
+![image](https://user-images.githubusercontent.com/94433515/229927535-0728759f-561d-4f89-b650-d1dcd4189ed4.png)
 
-Seguido de esto se le asignó una IP a cada dispositivo correspondiente a su VLAN.
+![image](https://user-images.githubusercontent.com/94433515/229927634-a14c400b-79fb-478e-a3fe-3523b74e926f.png)
 
-![image](https://user-images.githubusercontent.com/78554835/195761969-b15ac1a1-bc06-481b-b31e-be2c49161e95.png)
-
-Se realizó la configuración básica de los switches y router CISCo siguiendo la lista de comandos proporcionada en clase y se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. A partir de este punto se hicieron las respectivas verificaciones de los pasos mencionados anteriormente y por último la simulación para el análisis del trafico.
+Se realizó la configuración básica de los switches y router Cisco siguiendo la lista de comandos proporcionada en clase y en el documento. De esta forma. se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. 
 
 # Análisis y Resultados
 
@@ -80,10 +78,9 @@ La practica de laboratorio nos permitió aplicar los conocimientos vistos en cla
 Por otro lado el switch #2 fue configurado de la misma manera que los demás sin emabargo, presenta una falla de conectividad a la que despues de examinarlo no fue posible encontrarle solución.
 
 # Desafíos
-A la hora de realizar las pruebas observamos que había dificultades a la hora de realizar conexión entre computadores de la misma Vlan y diferente Vlan, por ende tampoco funcionaba el TELNET, para solucionarlo, miramos las conexiones y no encontrábamos ningún error, entonces decidimos realizar el cableado haciendo el seguimiento y verificando que los cables si estuvieran correctamente conectados por medio de la descripción que nos brinda Packet tracer.
-Por otro lado, tuvimos un problema con la conexión de entre los switches y computadores debido a que consideramos innecesario hacer uso de los "Copper wall mount" debido a que íbamos a hacer una conexión directa, sin embargo, al hacerlo de esta forma no funcionaba. Después de hacer la misma conexión pero esta vez sí haciendo uso de este, nos funcionó correctamente.
+A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
 # Referencias
-[1] Subnetting Examples There are three types of subnetting examples I will show in this document: 1) Subnetting when given a. (s. f.). Recuperado 13 de Octubre de 2022, de https://docplayer.net/6714465-Subnetting-examples-there-are-three-types-of-subnetting-examples-i-will-show-in-this-document.html?classId=f93af03a-a8e8-434d-8f2f-44d977213e9b
+[1] Cisco Systems, Inc. (2011). IPv6 Address Types. Cisco Press. https://www.ciscopress.com/articles/article.asp?p=3004580&seqNum=5
 
 [2] Juan M. Aranda. Cisco Switch - Basic configuration. Slides
 
