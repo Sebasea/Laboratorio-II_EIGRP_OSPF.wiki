@@ -63,10 +63,24 @@ La practica de laboratorio nos permitió aplicar los conocimientos vistos en cla
 
 # Desafíos
 A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
+# Acta de Reunión
+
+‌31 de marzo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para revisar el trabajo y plantear el trabajo, se decidió que buscaríamos información referente al Laboratorio.
+
+2 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para realizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTRANET MAD incluyendo R2_MAD.
+
+4 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para finalizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTERNET, realizar el video y su respectiva wiki.
+
+## Roles ##
+
+###Juan Esteban Villalobos: ### Documento Packet Tracer
+###Juan Sebastian Viracacha: ### Video y Wiki
+## Cabe resaltar que se hizo el trabajo totalmente juntos y en el mismo momento.
+
 # Referencias
 [1] Cisco Systems, Inc. (2011). IPv6 Address Types. Cisco Press. https://www.ciscopress.com/articles/article.asp?p=3004580&seqNum=5
 
 [2] Juan M. Aranda. Cisco Switch - Basic configuration. Slides
 
 
-‌
+
