@@ -75,6 +75,8 @@ En este proyecto utilizamos dos protocolos de enrutamiento los cuales son EIGRP 
 
 Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el cual al configurarlo de manera básica los respectivos Pool nos asignaba fácilmente las respectivas IPS a nuestros dispositivos deseados por lo cual siguiendo nuestro caso tuvimos que buscar una forma en la cual asignar estas IPS en IPv6 y crear dichos pool sin el servidor por lo que logramos encontrar un método el cual es a través del DHCP "stateless" (SLAAC) que va de la mano con DHCPv6 que es perfecto, ya que en este laboratorio estamos trabajando en su mayoría con ipv6, este método funciona de forma conjunta con DHCPv6 esta se utiliza por medio de los routers para que se pueda autoconfigurarse una dirección IPv6 obteniendo a través de un mensaje Router Advertisement, él segmente de red y dirección IPv6 de Gateway por parte del Router.
 
+De igual forma, se implemento Tunneling (o encapsulación), la cual es una técnica utilizada en redes de computadoras para enviar paquetes de datos de un protocolo dentro de otro protocolo. El objetivo principal del tunneling es permitir que los paquetes de datos viajen a través de una red que no es compatible con el protocolo original de los datos, en nuestro caso son datos o paquetes de una red IPv6 a una Red IPv4, configuramos un tunnel a traves de los routers ISP COL Y ISP MAD.
+
 # Configuraciones
 
 [SW_DMZ.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153657/SW_DMZ.txt)
@@ -101,11 +103,13 @@ Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el c
 
 # Conclusiones
 
-La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase acerca de los distintos tipos de protocolos de direccionamiento como lo son OSPF y EIGRP ya sea para IPv4 y IPv6 y de esta misma forma, reforzar habilidades y conocimientos en estos temas. De la misma manera, se aplicaron los conocimientos básicos para la configuración de dispositivos de red y el uso de comandos de red para la configuración misma.
+La práctica de laboratorio brindó una oportunidad invaluable para aplicar los conocimientos adquiridos en clase y llevarlos a la práctica, en particular en lo que respecta a los protocolos de direccionamiento OSPF y EIGRP para IPv4 y IPv6. Al trabajar con dispositivos de red, también se pudo reforzar habilidades y conocimientos en la configuración y el uso de comandos de red.
 
-A lo largo de la practica se encontraron distintos desafíos los cuales fuimos solucionando poco a poco. Sin embargo, existe un error que de momento no encontramos solución y es la conexión a la pagina web desde la red INTRANET MAD.
+Durante la práctica, se enfrentaron varios desafíos, que se abordaron y resolvieron de manera efectiva, lo que permitió mejorar aún más la comprensión de los conceptos teóricos. Sin embargo, la conexión a la página web desde la red INTRANET MAD sigue siendo un problema que aún no ha sido resuelto, y se requerirá de un esfuerzo adicional para encontrar una solución.
 
+Esta experiencia práctica no solo nos permitió consolidar y ampliar nuestros conocimientos en el campo de la redes de computadoras, sino que también nos brindó la oportunidad de trabajar en equipo, colaborar y resolver problemas en un entorno realista. Este tipo de práctica es esencial para prepararnos adecuadamente para el mundo laboral y para enfrentar los desafíos de una industria en constante evolución y cambio. En resumen, la práctica de laboratorio fue una experiencia valiosa e importante para nuestro desarrollo profesional.
 
+Además de los beneficios mencionados anteriormente, esta práctica de laboratorio también brinda una valiosa oportunidad para identificar áreas de mejora y aprendizaje para futuros laboratorios y prácticas. En particular, el problema de conexión a la página web desde la red INTRANET MAD puede servir como una lección para mejorar la solución de problemas y la capacidad de resolución de problemas en entornos de red. Es importante tomar en cuenta las dificultades encontradas en esta práctica para poder estar mejor preparados en futuras situaciones. La reflexión y la autoevaluación después de cada práctica pueden ayudar a mejorar la comprensión y habilidades técnicas, y por ende maximizar los resultados y beneficios en cada laboratorio o práctica en el futuro.
 
 # Desafíos
 A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
