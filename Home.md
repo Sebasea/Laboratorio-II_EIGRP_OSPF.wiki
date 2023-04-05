@@ -4,10 +4,10 @@ Welcome to the Laboratorio-II_EIGRP_OSPF wiki!
 
 ## ARCHIVO 
 
-[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/marianachca_unisabana_edu_co/EZcsyzE6ZP9FrEIZkn6a8fEBDoDgRqC9ZJJc13DjO4wmlw?e=SXD2KM)
+[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/r/personal/juanvirsu_unisabana_edu_co/Documents/Redes/Lab%20II%20Redes(Juan%20Esteban%20V%20_%20Juan%20Sebastian%20V).pkt?csf=1&web=1&e=kZioOZ)
 
 ## VIDEO 
-[VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/marianachca_unisabana_edu_co/EbNFrWuAW69Fot4diC2Zk_EB9JfPnNvpPpJVV9FY_hFqYA?e=B4DAq0)
+[VIDEO SOLUCIÓN](https://unisabanaedu-my.sharepoint.com/:u:/r/personal/juanvirsu_unisabana_edu_co/Documents/Redes/Lab%20II%20Redes(Juan%20Esteban%20V%20_%20Juan%20Sebastian%20V).pkt?csf=1&web=1&e=kZioOZ)
 
 # Procedimiento
 
