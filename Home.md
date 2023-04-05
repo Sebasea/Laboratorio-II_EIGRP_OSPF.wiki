@@ -57,9 +57,17 @@ Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el c
 
 [SW1_Infranet.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153621/SW1_Infranet.txt)
 
-[R1_BOG.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153638/R1_BOG.txt)
+[R1_BOG.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11156022/R1_BOG.txt)
 
-[R2_ESP.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11154006/R2_ESP.txt)
+[ISP_ESP.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11155982/ISP_ESP.txt)
+
+[ISP_NET.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11155995/ISP_NET.txt)
+
+[ISP_FL.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11156013/ISP_FL.txt)
+
+[ISP_BOG.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11156007/ISP_BOG.txt)
+
+[R2_ESP.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11155978/R2_ESP.txt)
 
 [SW5_Intranet.txt](https://github.com/Sebasea/Laboratorio-II_EIGRP_OSPF/files/11153972/SW5_Intranet.txt)
 
