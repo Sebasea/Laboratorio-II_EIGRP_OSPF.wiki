@@ -73,8 +73,8 @@ A la hora de realizar la configuración de las red de router en INTERNET IPv6, s
 
 ## Roles ##
 
-###Juan Esteban Villalobos: ### Documento Packet Tracer
-###Juan Sebastian Viracacha: ### Video y Wiki
+### **Juan Esteban Villalobos:** Documento Packet Tracer
+### **Juan Sebastian Viracacha:** Video y Wiki
 ## Cabe resaltar que se hizo el trabajo totalmente juntos y en el mismo momento.
 
 # Referencias
