@@ -93,7 +93,7 @@ Al realizar la parte de MAD en la topología de red enfrentarnos otra vez a la c
 
 2 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para realizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTRANET MAD incluyendo R2_MAD.
 
-4 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para finalizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTERNET, realizar el video y su respectiva wiki.
+4 y 5 de abril de 2023: Se reunieron Juan Esteban Y Juan Sebastian para avanzar en una reunión para finalizar en el archivo Cisco Packet Tracer, se avanzó en la configuración de la INTERNET, realizar el video y su respectiva wiki.
 
 ## Roles ##
 
