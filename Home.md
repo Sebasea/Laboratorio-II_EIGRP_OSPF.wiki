@@ -82,6 +82,7 @@ Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el c
 La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase acerca de los distintos tipos de protocolos de direccionamiento como lo son OSPF y EIGRP ya sea para IPv4 y IPv6 y de esta misma forma, reforzar habilidades y conocimientos en estos temas. De la misma manera, se aplicaron los conocimientos básicos para la configuración de dispositivos de red y el uso de comandos de red para la configuración misma.
 
 
+
 # Desafíos
 A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
 
