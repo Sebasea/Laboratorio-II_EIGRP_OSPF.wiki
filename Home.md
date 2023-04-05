@@ -55,21 +55,25 @@ Los servicios de red que manejamos en este proyecto fueron IPv6 e IPv4 los cuale
 
 3.Soporte nativo para características multimedia: Ipv6 Esta característica en especial facilita la transmisión de contenido multimedia a través de internet sin la necesidad de configuraciones extra.
 
-En este proyecto utilizamos dos protocolos de enrutamiento los cuales son EIGRP (Protocolo de vector distancia) y OSPF (protocolo de estado de nelace) que fueron los trabajados en clase y que basados en los requerimiento de red por parte de la topologia presentada por mnuestro profesor e igualmente sus propias caracteristicas por parte de cada uno son de las mejores opciones en cunato a portocolos de enrutamiento. A continuacion explicaremos algunas de dichas caracteriticas de ambos protocolos:
+En este proyecto utilizamos dos protocolos de enrutamiento los cuales son EIGRP (Protocolo de vector distancia) y OSPF (protocolo de estado de enlace) que fueron los trabajados en clase y que basados en los requerimientos de red por parte de la topología presentada por nuestro profesor e igualmente sus propias características por parte de cada uno son de las mejores opciones en cuanto a protocolos de enrutamiento. A continuación explicaremos algunas de dichas características de ambos protocolos:
 
 -EIGRP:Protocolo de enrutamiento que utiliza una tabla de enrutamiento para determinar la mejor ruta para cada destino en función de la distancia media en saltos del router, se utiliza en redes empresariales de tamaño mediano a grande.
 
- 1. Convergencia: EIGRP tiene una convergencia muy rapida, lo cual acelera la propagacion de la informacion de estado de la red e igulamente la red puede recuperarse rapidamnete de cualquier interrupcion o falla.
- 2. Tolerancia a fallos: EIGRP tiene la capcidad de realizar equilibrio de carga y failover entre rutas, por lo que esto da paso a que tenga la red una mayor tolerancia a fallos y una mayor disponibilidad de la red.
+ 1. Convergencia: EIGRP tiene una convergencia muy rápida, lo cual acelera la propagación de la información de estado de la red e igualmente la red puede recuperarse rápidamente de cualquier interrupción o falla.
+
+ 2. Tolerancia a fallos: EIGRP tiene la capacidad de realizar equilibrio de carga y failover entre rutas, por lo que esto da paso a que tenga la red una mayor tolerancia a fallos y una mayor disponibilidad de la red.
+
+ 3. Soporte en redes grandes y complejas: Funciona muy bien en este tipo de redes empresariales y puede soportar miles de rutas.
 
 -OSPF: Protocolo de enrutamiento que funciona mediante el intercambio de información sobre la topología de ka red ente los routers por medio de la difusión de paquetes de estado de enlace, se utiliza comúnmente en redes empresariales de gran tamaño.
 
- 1.
+ 1. Flexibilidad: Al ser un protocolo de estado de enlace, lo que significa que cada router tiene una vista completa de la topología de red, lo que permite mayor flexibilidad a la configuración de políticas de enrutamiento y optimización de la ruta.
 
+ 2. Soporte para múltiples áreas: OSPF puede dividir la red en áreas, lo que permite una mayor escalabilidad y una mayor eficiencia en el intercambio de información de enrutamiento.
+
+ 3. Métricas ajustables: OSPF utiliza una métrica de costo que puede ser maleable para tener en cuenta otros factores como la congestión y la calidad del enlace.
 
 Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el cual al configurarlo de manera básica los respectivos Pool nos asignaba fácilmente las respectivas IPS a nuestros dispositivos deseados por lo cual siguiendo nuestro caso tuvimos que buscar una forma en la cual asignar estas IPS en IPv6 y crear dichos pool sin el servidor por lo que logramos encontrar un método el cual es a través del DHCP "stateless" (SLAAC) que va de la mano con DHCPv6 que es perfecto, ya que en este laboratorio estamos trabajando en su mayoría con ipv6, este método funciona de forma conjunta con DHCPv6 esta se utiliza por medio de los routers para que se pueda autoconfigurarse una dirección IPv6 obteniendo a través de un mensaje Router Advertisement, él segmente de red y dirección IPv6 de Gateway por parte del Router.
-
-
 
 # Configuraciones
 
