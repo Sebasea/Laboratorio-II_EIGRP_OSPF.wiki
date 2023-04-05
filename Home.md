@@ -76,6 +76,9 @@ La practica de laboratorio nos permitió aplicar los conocimientos vistos en cla
 
 # Desafíos
 A la hora de realizar la configuración de las red de router en INTERNET IPv6, se tuvo que revisar y analizar como configurar correctamente y elegir que Protocolos de Direccionamiento se debía usar en los distintos routers.
+
+Al realizar la parte de MAD en la topología de red enfrentarnos otra vez a la configuración de las VLANs y la conexión inter-VLANs la cual nos dio muchos problemas el laboratorio pasado, ya que no logramos dar esta comunicación entre distintas VLANs lo cual al volver a retomar en este laboratorio realizando un mejor análisis y realizando las configuraciones pertinentes al Router, los 2 Switch y al Multilayer Switch logramos crear esta conexión.
+
 # Acta de Reunión
 
 ‌31 de marzo de 2023: Se reunieron Juan Esteban Y Juan Sebastian para revisar el trabajo y plantear el trabajo, se decidió que buscaríamos información referente al Laboratorio.
