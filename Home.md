@@ -13,11 +13,7 @@ Welcome to the Laboratorio-II_EIGRP_OSPF wiki!
 
 Para la elaboración de este laboratorio se utilizó la topología de red empleada en el challenge 3. Una vez montada la estructura, se agregaron otros dispositivos para crear la red INTERNET -IPv4- y INTRANET MAD -IPv6-. El segundo paso fue plantear el direccionamiento tanto IPv6 y IPv4 en la red global.
 
-![image](https://user-images.githubusercontent.com/94433515/229927535-0728759f-561d-4f89-b650-d1dcd4189ed4.png)
-
-![image](https://user-images.githubusercontent.com/94433515/229927634-a14c400b-79fb-478e-a3fe-3523b74e926f.png)
-
-![image](https://user-images.githubusercontent.com/94433515/230006266-a39581bc-47b1-4a1d-a4ff-1ea01b4d9535.png)
+![image](https://user-images.githubusercontent.com/94433515/230006529-f322bdc5-fe80-456a-8a72-ca84f2a7593b.png)
 
 
 Se realizó la configuración básica de los switches y router Cisco siguiendo la lista de comandos proporcionada en clase y en el documento. De esta forma. se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. 
