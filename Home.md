@@ -43,7 +43,7 @@ Los servicios de red que manejamos en este proyecto fueron IPv6 e IPv4 los cuale
 
 2.Mayor eficiencia: Ipv6 maneja un enrutamiento más eficiente y simplificado por lo que mejora el rendimiento y reduce la carga en dispositivos de red en comparación con IPv4.
 
-3. Soporte nativo para características multimedia: Ipv6 Esta característica en especial facilita la transmisión de contenido multimedia a través de internet sin la necesidad de configuraciones extra.
+3.Soporte nativo para características multimedia: Ipv6 Esta característica en especial facilita la transmisión de contenido multimedia a través de internet sin la necesidad de configuraciones extra.
 
 
 
