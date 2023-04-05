@@ -39,6 +39,11 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 ![image](https://user-images.githubusercontent.com/94433515/229946757-c55330bb-cc41-4261-82eb-354ad051924a.png)
 
+**Conexión a la Pagina web**
+
+![image](https://user-images.githubusercontent.com/94433515/230133767-95e644f3-8ade-46cd-85a8-efaeb6a35dcf.png)
+
+
 Los servicios de red que manejamos en este proyecto fueron IPv6 e IPv4 los cuales ofrecen servicios similares, pero su gran diferencia es la cantidad de redes que pueden tener, ya que esta capacidad que tiene IPv6 supera con creces las de Ipv4 y esta fue creada para reemplazar IPv4 por lo que además de la capacidad también tiene otras ventajas basadas en los requerimientos de la red la cuales mencionaré a continuación:
 
 1.Mayor seguridad: IPv6 tiene nuevas características para este aspecto de la seguridad, como la autenticación y la privacidad de las direcciones, lo cual permite proteger de maneras más adecuada la red de ataques y garantiza la integridad de los datos transmitidos.
