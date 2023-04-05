@@ -43,6 +43,9 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 ![image](https://user-images.githubusercontent.com/94433515/230133767-95e644f3-8ade-46cd-85a8-efaeb6a35dcf.png)
 
+![image](https://user-images.githubusercontent.com/94433515/230135025-d3a602fe-4eea-43ea-8669-bb624cef0507.png)
+
+A través de los mensajes PDU nos permite encontrar y verificar la conexión de red IPv4 en "INTERNET", confirmando de esta forma que existe funcionamiento interno de todas las partes/interfaces en nuestra red (INTRANET COL, SERVIDORES, INTERNET y INTRANET MAD).
 
 Los servicios de red que manejamos en este proyecto fueron IPv6 e IPv4 los cuales ofrecen servicios similares, pero su gran diferencia es la cantidad de redes que pueden tener, ya que esta capacidad que tiene IPv6 supera con creces las de Ipv4 y esta fue creada para reemplazar IPv4 por lo que además de la capacidad también tiene otras ventajas basadas en los requerimientos de la red la cuales mencionaré a continuación:
 
@@ -94,9 +97,9 @@ Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el c
 
 # Conclusiones
 
-
-
 La practica de laboratorio nos permitió aplicar los conocimientos vistos en clase acerca de los distintos tipos de protocolos de direccionamiento como lo son OSPF y EIGRP ya sea para IPv4 y IPv6 y de esta misma forma, reforzar habilidades y conocimientos en estos temas. De la misma manera, se aplicaron los conocimientos básicos para la configuración de dispositivos de red y el uso de comandos de red para la configuración misma.
+
+A lo largo de la practica se encontraron distintos desafíos los cuales fuimos solucionando poco a poco. Sin embargo, existe un error que de momento no encontramos solución y es la conexión a la pagina web desde la red INTRANET MAD.
 
 
 
