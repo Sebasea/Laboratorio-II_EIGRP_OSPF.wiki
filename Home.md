@@ -37,6 +37,19 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 ![image](https://user-images.githubusercontent.com/94433515/229946757-c55330bb-cc41-4261-82eb-354ad051924a.png)
 
+Los servicios de red que manejamos en este proyecto fueron IPv6 e IPv4 los cuales ofrecen servicios similares, pero su gran diferencia es la cantidad de redes que pueden tener, ya que esta capacidad que tiene IPv6 supera con creces las de Ipv4 y esta fue creada para reemplazar IPv4 por lo que además de la capacidad también tiene otras ventajas basadas en los requerimientos de la red la cuales mencionaré a continuación:
+
+1.Mayor seguridad: IPv6 tiene nuevas características para este aspecto de la seguridad, como la autenticación y la privacidad de las direcciones, lo cual permite proteger de maneras más adecuada la red de ataques y garantiza la integridad de los datos transmitidos.
+
+2.Mayor eficiencia: Ipv6 maneja un enrutamiento más eficiente y simplificado por lo que mejora el rendimiento y reduce la carga en dispositivos de red en comparación con IPv4.
+
+3. Soporte nativo para características multimedia: Ipv6 Esta característica en especial facilita la transmisión de contenido multimedia a través de internet sin la necesidad de configuraciones extra.
+
+
+
+Debido a que no teníamos a nuestra disposición el uso de un servidor DHCP el cual al configurarlo de manera básica los respectivos Pool nos asignaba fácilmente las respectivas IPS a nuestros dispositivos deseados por lo cual siguiendo nuestro caso tuvimos que buscar una forma en la cual asignar estas IPS en IPv6 y crear dichos pool sin el servidor por lo que logramos encontrar un método el cual es a través del DHCP "stateless" (SLAAC) que va de la mano con DHCPv6 que es perfecto, ya que en este laboratorio estamos trabajando en su mayoría con ipv6, este método funciona de forma conjunta con DHCPv6 esta se utiliza por medio de los routers para que se pueda autoconfigurarse una dirección IPv6 obteniendo a través de un mensaje Router Advertisement, él segmente de red y dirección IPv6 de Gateway por parte del Router.
+
+
 
 # Configuraciones
 
