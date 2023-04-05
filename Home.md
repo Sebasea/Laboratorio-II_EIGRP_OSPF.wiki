@@ -17,6 +17,8 @@ Para la elaboración de este laboratorio se utilizó la topología de red emplea
 
 
 Se realizó la configuración básica de los switches y router Cisco siguiendo la lista de comandos proporcionada en clase y en el documento. De esta forma. se le asignaron las IP establecidas en la tabla anterior a cada interfaz de red. 
+![image](https://user-images.githubusercontent.com/94433515/230006898-d9a15f1e-4274-4377-824e-24c1abfc989d.png)
+
 
 # Análisis y Resultados
 
