@@ -47,6 +47,9 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 A través de los mensajes PDU nos permite encontrar y verificar la conexión de red IPv4 en "INTERNET", confirmando de esta forma que existe funcionamiento interno de todas las partes/interfaces en nuestra red (INTRANET COL, SERVIDORES, INTERNET y INTRANET MAD).
 
+
+
+
 Los servicios de red que manejamos en este proyecto fueron IPv6 e IPv4 los cuales ofrecen servicios similares, pero su gran diferencia es la cantidad de redes que pueden tener, ya que esta capacidad que tiene IPv6 supera con creces las de Ipv4 y esta fue creada para reemplazar IPv4 por lo que además de la capacidad también tiene otras ventajas basadas en los requerimientos de la red la cuales mencionaré a continuación:
 
 1.Mayor seguridad: IPv6 tiene nuevas características para este aspecto de la seguridad, como la autenticación y la privacidad de las direcciones, lo cual permite proteger de maneras más adecuada la red de ataques y garantiza la integridad de los datos transmitidos.
