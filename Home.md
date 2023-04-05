@@ -43,6 +43,8 @@ Se realizó la configuración básica de los switches y router Cisco siguiendo l
 
 ![image](https://user-images.githubusercontent.com/94433515/230133767-95e644f3-8ade-46cd-85a8-efaeb6a35dcf.png)
 
+**Conexión IPv4**
+
 ![image](https://user-images.githubusercontent.com/94433515/230135025-d3a602fe-4eea-43ea-8669-bb624cef0507.png)
 
 A través de los mensajes PDU nos permite encontrar y verificar la conexión de red IPv4 en "INTERNET", confirmando de esta forma que existe funcionamiento interno de todas las partes/interfaces en nuestra red (INTRANET COL, SERVIDORES, INTERNET y INTRANET MAD).
